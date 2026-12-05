@@ -1,0 +1,41 @@
+# Local workspaces and IDEs
+.operit/
+.backup/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Machine-specific configuration and credentials
+local.properties
+.env
+.env.*
+keystore.properties
+signing.properties
+secrets.properties
+github.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Gradle, Android and native build output
+.gradle/
+.kotlin/
+build/
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.log
+
+# Local ARM64 environment bootstrap
+/tools/aapt2/
+/setup_android_env.sh
